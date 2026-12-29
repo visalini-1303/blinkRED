@@ -60,7 +60,7 @@ The ESP32 firmware implements a deterministic state machine with the following d
 
 * `SETTLE_MS = 3000`: Startup eye-open baseline calibration window (supports automatic pin discovery on **GPIO 27** and **GPIO 23**).
 * `DEBOUNCE_MS = 30`: Minimum transition duration to filter electrical spikes and optical jitter.
-* `MIN_BLINK_MS = 60`: Minimum valid eye-closure duration.
+* `MIN_BLINK_MS = 60`: Minimum valid eye-closure duration received as an input from the user.
 * `PATTERN_GAP_MS = 1200`: Eye-open silence window marking the completion of a blink sequence.
 * `LONG_BLINK_MS = 1500`: Prolonged closure threshold to trigger the emergency alarm.
 * `REBASE_MS = 5000`: Automatic recalibration timeout if frame displacement shifts the resting state.
